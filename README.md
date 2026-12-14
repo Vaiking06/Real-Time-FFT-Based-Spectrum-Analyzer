@@ -36,8 +36,8 @@ The embedded design uses **two hardware-triggered SAR ADCs in an interleaved arr
  │      ▼                                                       │
  │  Sample clock + phase control                                │
  │      │                                                       │
- │      ├──────────────► ADC 1 ──► DMA acquisition buffer ──┐    │
- │      │                                                   ├─►  │
+ │      ├──────────────► ADC 1 ──► DMA acquisition buffer ──┐   │
+ │      │                                                   ├─► │
  │      └──────────────► ADC 2 ──► DMA acquisition buffer ─┘    │
  │                                                │             │
  │                                      Sample interleaving     │
@@ -54,11 +54,11 @@ The embedded design uses **two hardware-triggered SAR ADCs in an interleaved arr
                                                   │ USB-UART
                                                   ▼
  ┌──────────────────────────────────────────────────────────────┐
- │                         PC application                        │
+ │                         PC application                       │
  │                                                              │
  │  Serial packet reception → Packet decoding → ADC scaling     │
  │                                      │                       │
- │                              PyQt5 / PyQtGraph GUI            │
+ │                              PyQt5 / PyQtGraph GUI           │
  │                                      │                       │
  │                     Live spectrum / peaks / measurements     │
  └──────────────────────────────────────────────────────────────┘
@@ -372,7 +372,7 @@ It documents the problem statement, hardware and software architecture, acquisit
 ## Authors
 
 - **Vaikunth R** — IMT2023566
-- **IMT2023602**
+- **Shudharshan A** — IMT2023602
 
 ## License
 
