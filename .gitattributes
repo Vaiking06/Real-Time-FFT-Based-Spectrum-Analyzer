@@ -1,2 +1,6 @@
+# Count original PSoC firmware source files as C
+FFT_Spectrum_Analyzer_Interleaving/Design01.cydsn/myProject/** linguist-generated=false linguist-vendored=false
+
+# C source and header files
 *.c linguist-language=C
 *.h linguist-language=C
