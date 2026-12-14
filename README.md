@@ -374,6 +374,12 @@ It documents the problem statement, hardware and software architecture, acquisit
 - **Vaikunth R** — IMT2023566
 - **Shudharshan A** — IMT2023602
 
+
 ## License
 
-No license has been specified. Unless a license is added, the repository is publicly viewable (if made public), but reuse and redistribution are not automatically granted.
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Vaikunth R and Shudharshan A.
+
+The MIT License applies to the original work contributed by the project authors. Third-party libraries, vendor-provided components, and other externally sourced materials remain subject to their respective licenses and terms.
+
