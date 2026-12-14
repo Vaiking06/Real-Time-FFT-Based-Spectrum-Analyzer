@@ -1,0 +1,36 @@
+1st Screenshot:	 Bits: 12	Signal: Square		Amplitude:0.8 Volts	Frequency:3500 Hz	Fs:64KHz
+	
+2nd Screenshot:	 Bits: 12	Signal: Sine		Amplitude:0.95 Volts	Frequency:3500 Hz	Fs:64KHz	Display: Monochromatic Yellow
+
+3rd Screenshot:	 Bits: 12	Signal: Sine		Amplitude:0.95		Frequency:3500 Hz	Fs:64KHz	Display: Cyberpunk	
+
+4th Screenshot:	 Bits: 12	Signal: Sine		Amplitude:0.95		Frequency:3500 Hz	Fs:64KHz	Display: Inferno	
+
+5th Screenshot:	 Bits: 12	Signal: Triangle	Amplitude:0.85		Frequency:3500 Hz	Fs:64KHz	
+	
+6th Screenshot:	 Bits: 12	Signal: Square		Amplitude:0.80		Frequency:156250 Hz	Fs:2000KHz	LPF: NA	
+
+7th Screenshot:	 Bits: 12	Signal: Square		Amplitude:0.80		Frequency:156250 Hz	Fs:2000KHz	LPF: 70000 Hz(slope=-80 dB/decade)
+
+8th Screenshot:	 Bits: 12	Signal: Square		Amplitude:0.80		Frequency:156250 Hz	Fs:2000KHz	LPF: 330000 Hz(slope=-100 dB/decade)
+
+9th Screenshot:  Bits: 12	Signal: Square		Amplitude:0.80		Frequency:164000 Hz	Fs:2000KHz	(Freq between two bins)
+
+10th Screenshot: Bits: 12	Signal: Square		Amplitude:0.80		Frequency:165000 Hz	Fs:2000KHz	Plot: Line, Display: Cyberpunk
+
+11th Screenshot: Bits: 12	Signal: Square		Amplitude:0.80		Frequency:165000 Hz	Fs:2000KHz	Plot: Stem, Display: Cyberpunk
+
+12th Screenshot: Bits: 8	Signal: Sine		Amplitude:0.95		Frequency:200000 Hz	Fs:2571.429KHz	(Max Spec Update rate)	[1/64]
+
+13th Screenshot: Bits: 8	Signal: Sine		Amplitude:0.95		Frequency:200000 Hz	Fs:2571.429KHz	(Max Spec Update rate)	[all]
+
+14th Screenshot: Bits: 12	Signal: Triangle	Amplitude:0.85		Frequency:156250 Hz	Fs:2000KHz
+
+15th Screenshot: Bits: 10	Signal: Triangle	Amplitude:0.85		Frequency:175700 Hz	Fs:2250KHz	
+
+16th Screenshot: Bits: 8	Signal: Triangle	Amplitude:0.85		Frequency:200000 Hz	Fs:2571.429KHz
+
+17th Screenshot: Bits: 8	Signal: Triangle	Amplitude:0.85		Frequency:61500 Hz	Fs:493.151KHz (Max Spec Update rate)	[1/64]
+
+
+
