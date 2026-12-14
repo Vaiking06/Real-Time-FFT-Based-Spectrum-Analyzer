@@ -1,0 +1,51 @@
+
+# =====================================================
+# PSoC Creator generated/build output
+# =====================================================
+**/codegentemp/
+**/Generated_Source/PSoC5/
+**/CortexM3/
+**/Debug/
+**/Release/
+**/Build/
+**/BUILD.log
+**/REBUILD.log
+
+# PSoC Creator backup files
+*.cywrk.DELL
+*.cyprj.DELL
+
+# =====================================================
+# Compiler/build artifacts
+# =====================================================
+*.o
+*.obj
+*.elf
+*.map
+*.lst
+*.hex
+*.elf.hex
+*.log
+*.tmp
+
+# =====================================================
+# Python environments and caches
+# =====================================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# =====================================================
+# Editors and operating systems
+# =====================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =====================================================
+# Temporary files
+# =====================================================
+*.bak
